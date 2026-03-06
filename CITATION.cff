@@ -1,0 +1,25 @@
+﻿cff-version: 1.2.0
+message: "If you use this repository, please cite the manuscript and this software record."
+title: "A Scalable Immune State Scoring Framework Integrating High-Dimensional Cytometry to Quantify Immunological Aging and Tumor-Associated Remodeling"
+version: "1.0.0"
+date-released: 2026-03-05
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Min
+  - family-names: Wu
+    given-names: Shiwei
+  - family-names: Zhao
+    given-names: Chengkui
+  - family-names: Yu
+    given-names: Lei
+  - family-names: Feng
+    given-names: Weixing
+license: "Apache-2.0"
+keywords:
+  - immune state
+  - flow cytometry
+  - immunological aging
+  - cancer immune remodeling
+  - machine learning
+  - pseudotime

@@ -1,0 +1,21 @@
+﻿name: immune_state
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8
+  - pip
+  - pip:
+      - numpy==1.24.4
+      - pandas==1.5.3
+      - scipy==1.9.3
+      - scikit-learn==1.2.2
+      - matplotlib==3.7.5
+      - seaborn==0.13.2
+      - umap-learn==0.5.6
+      - lightgbm==3.3.5
+      - xgboost==1.7.6
+      - joblib==1.3.2
+      - fcsparser==0.2.8
+      - adjustText==1.2.0
+      - Pillow==10.4.0
